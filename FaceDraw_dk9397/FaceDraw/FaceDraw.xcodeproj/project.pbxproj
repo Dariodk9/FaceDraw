@@ -1,0 +1,32 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 60; objects = {
+A1B2C3D4E5F6000000000010 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceView.swift; sourceTree = "<group>"; };
+A1B2C3D4E5F6000000000017 = { isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000000010; };
+A1B2C3D4E5F6000000000011 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Grid.swift; sourceTree = "<group>"; };
+A1B2C3D4E5F6000000000018 = { isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000000011; };
+A1B2C3D4E5F6000000000012 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sketch.swift; sourceTree = "<group>"; };
+A1B2C3D4E5F6000000000019 = { isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000000012; };
+A1B2C3D4E5F6000000000013 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceShapes.swift; sourceTree = "<group>"; };
+A1B2C3D4E5F600000000001A = { isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000000013; };
+A1B2C3D4E5F6000000000014 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceDrawApp.swift; sourceTree = "<group>"; };
+A1B2C3D4E5F600000000001B = { isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000000014; };
+A1B2C3D4E5F6000000000015 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+A1B2C3D4E5F600000000001C = { isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000000015; };
+A1B2C3D4E5F6000000000016 = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+A1B2C3D4E5F600000000001D = { isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000000016; };
+A1B2C3D4E5F6000000000001 = { isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = { A1B2C3D4E5F6000000000005 = { CreatedOnToolsVersion = 16.0; }; }; };  mainGroup = A1B2C3D4E5F6000000000002; productRefGroup = A1B2C3D4E5F6000000000004; targets = (A1B2C3D4E5F6000000000005,); buildConfigurationList = A1B2C3D4E5F600000000000A; compatibilityVersion = "Xcode 16.0"; developmentRegion = en; knownRegions = (en, Base); projectDirPath = ""; projectRoot = ""; };
+A1B2C3D4E5F6000000000002 = { isa = PBXGroup; children = (A1B2C3D4E5F6000000000003,A1B2C3D4E5F6000000000004,); sourceTree = "<group>"; };
+A1B2C3D4E5F6000000000003 = { isa = PBXGroup; path = FaceDraw; children = (A1B2C3D4E5F6000000000010,A1B2C3D4E5F6000000000011,A1B2C3D4E5F6000000000012,A1B2C3D4E5F6000000000013,A1B2C3D4E5F6000000000014,A1B2C3D4E5F6000000000015,A1B2C3D4E5F6000000000016,); sourceTree = "<group>"; };
+A1B2C3D4E5F6000000000004 = { isa = PBXGroup; name = Products; children = (A1B2C3D4E5F6000000000006,); sourceTree = "<group>"; };
+A1B2C3D4E5F6000000000006 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = FaceDraw.app; sourceTree = BUILT_PRODUCTS_DIR; };
+A1B2C3D4E5F6000000000005 = { isa = PBXNativeTarget; name = FaceDraw; productName = FaceDraw; productReference = A1B2C3D4E5F6000000000006; productType = "com.apple.product-type.application"; buildConfigurationList = A1B2C3D4E5F600000000000B; buildPhases = (A1B2C3D4E5F6000000000007,A1B2C3D4E5F6000000000008,A1B2C3D4E5F6000000000009,); dependencies = (); buildRules = (); };
+A1B2C3D4E5F6000000000007 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A1B2C3D4E5F6000000000017,A1B2C3D4E5F6000000000018,A1B2C3D4E5F6000000000019,A1B2C3D4E5F600000000001A,A1B2C3D4E5F600000000001B,A1B2C3D4E5F600000000001C,); runOnlyForDeploymentPostprocessing = 0; };
+A1B2C3D4E5F6000000000008 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A1B2C3D4E5F600000000001D,); runOnlyForDeploymentPostprocessing = 0; };
+A1B2C3D4E5F6000000000009 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+A1B2C3D4E5F600000000000A = { isa = XCConfigurationList; buildConfigurations = (A1B2C3D4E5F600000000000C,A1B2C3D4E5F600000000000D,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+A1B2C3D4E5F600000000000B = { isa = XCConfigurationList; buildConfigurations = (A1B2C3D4E5F600000000000E,A1B2C3D4E5F600000000000F,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+A1B2C3D4E5F600000000000C = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SWIFT_VERSION = 6.0;  }; };
+A1B2C3D4E5F600000000000D = { isa = XCBuildConfiguration; name = Release; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SWIFT_VERSION = 6.0;  }; };
+A1B2C3D4E5F600000000000E = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SWIFT_VERSION = 6.0; PRODUCT_NAME = FaceDraw; PRODUCT_BUNDLE_IDENTIFIER = edu.rit.dk9397.FaceDraw; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor; CODE_SIGN_STYLE = Automatic;  }; };
+A1B2C3D4E5F600000000000F = { isa = XCBuildConfiguration; name = Release; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SWIFT_VERSION = 6.0; PRODUCT_NAME = FaceDraw; PRODUCT_BUNDLE_IDENTIFIER = edu.rit.dk9397.FaceDraw; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor; CODE_SIGN_STYLE = Automatic;  }; };
+}; rootObject = A1B2C3D4E5F6000000000001; }
